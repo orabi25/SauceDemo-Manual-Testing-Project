@@ -4,9 +4,6 @@ Hi, I'm **Ahmed Orabi**, a software tester. This is my manual testing project on
 
 Everything is managed in **Jira** (project **SD**): https://aorabi110.atlassian.net/jira/software/projects/SD/boards/3
 
-> "المشروع ده علّمني مبلّغش عن Bug من أول نظرة. أعمل Refresh وأجرّب تاني الأول — مرة كان هيطلع بلاغ غلط بسبب إن الصفحة بس ماتحدثتش."
-> — Ahmed
-
 ## What I did
 
 | Part | Count |
