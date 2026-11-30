@@ -1,0 +1,1 @@
+{"_postman_variable_scope":"environment","id":"saucedemo-fakestore-env","name":"FakeStore API - Environment","values":[{"enabled":true,"key":"baseUrl","value":"https://fakestoreapi.com"},{"enabled":true,"key":"token","value":""}]}
