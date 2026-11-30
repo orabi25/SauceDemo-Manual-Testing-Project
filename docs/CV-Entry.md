@@ -12,4 +12,4 @@ Personal project where I tested the SauceDemo e-commerce site end to end:
 - Wrote the test plan, test summary and traceability matrix (RTM) for the project following the STLC.
 
 Jira board: https://aorabi110.atlassian.net/jira/software/projects/SD/boards/3
-GitHub: (add repo link after publishing)
+GitHub: https://github.com/orabi25/SauceDemo-Manual-Testing-Project
